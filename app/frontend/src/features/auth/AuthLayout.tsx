@@ -63,10 +63,11 @@ export function AuthLayout({ children, onExit }: Props) {
               )}
             </div>
             <h2 className="text-4xl font-semibold leading-[1.08] tracking-[-.055em]">
-              Understand muscle fatigue, one rep at a time.
+              Review your set, one rep at a time.
             </h2>
             <p className="max-w-xs text-sm leading-6 text-white/60">
-              Record a curl set and see how close you may be to your lifting limit.
+              Record a curl set, explore experimental RIR estimates, and check
+              the completed reps.
             </p>
           </div>
           <div className="relative flex items-center gap-2 text-xs text-white/50">

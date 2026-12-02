@@ -5,7 +5,7 @@ const enabled = process.env.PLAYWRIGHT_LIVE_API === "1";
 test("live API journey reads current routes and handles an undecodable uploaded clip", async ({ page }) => {
   test.skip(!enabled, "run with PLAYWRIGHT_LIVE_API=1 and API_PROXY_TARGET pointed at a disposable local uvicorn");
   await page.goto("/");
-  await expect(page.getByRole("heading", { name: /track muscle fatigue/i })).toBeVisible();
+  await expect(page.getByRole("heading", { name: /estimate reps remaining/i })).toBeVisible();
   await expect(page.getByText("Upload your curl set")).toBeVisible();
   await page.getByLabel("Choose a curl video").setInputFiles({
     name: "browser-smoke.mp4",

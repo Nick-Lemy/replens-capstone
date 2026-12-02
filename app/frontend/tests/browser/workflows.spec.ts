@@ -8,15 +8,15 @@ const start = async (page: import("@playwright/test").Page) => {
 
 test("upload rejects an unsupported file, completes a fixture analysis, and keeps unavailable RIR unavailable through history", async ({ page }) => {
   await start(page);
-  await expect(page.getByRole("heading", { name: /track muscle fatigue/i })).toBeVisible();
+  await expect(page.getByRole("heading", { name: /estimate reps remaining/i })).toBeVisible();
   await page.getByLabel("Choose a curl video").setInputFiles({ name: "notes.txt", mimeType: "text/plain", buffer: Buffer.from("not video") });
   await expect(page.getByText("Choose an MP4, MOV, M4V or WebM video.")).toBeVisible();
   await chooseVideo(page);
   await page.getByRole("button", { name: "Analyze set" }).click();
   await expect(page.getByRole("heading", { name: /your set review/i })).toBeVisible({ timeout: 10_000 });
-  await expect(page.getByRole("heading", { name: "Muscle fatigue estimate" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Repetitions in reserve estimate" })).toBeVisible();
   await expect(page.getByText("An estimate is unavailable for this rep.")).toBeVisible();
-  await expect(page.getByText(/Estimated near your lifting limit|Reps remaining estimated/)).toHaveCount(0);
+  await expect(page.getByText(/Estimated 2 or fewer reps remaining|Reps remaining estimated/)).toHaveCount(0);
   await page.getByRole("button", { name: "Save session" }).click();
   await expect(page.getByRole("button", { name: "Saved" })).toBeVisible();
   await page.getByRole("button", { name: "History" }).click();
@@ -52,7 +52,7 @@ test("authentication forms validate confirmation and support forgot, verificatio
   await expect(page.getByRole("alert")).toHaveText("Passwords do not match.");
 
   await page.goto("/?auth=verify&token=fixture-token");
-  await expect(page.getByRole("heading", { name: /track muscle fatigue/i })).toBeVisible();
+  await expect(page.getByRole("heading", { name: /estimate reps remaining/i })).toBeVisible();
   await expect(page).toHaveURL(/#analyze$/);
 
   await page.goto("/?auth=login");
@@ -118,7 +118,7 @@ test("rounded display does not change the raw prediction or its threshold meanin
   await page.getByRole("button", { name: "Analyze set" }).click();
   await expect(page.getByRole("heading", { name: /your set review/i })).toBeVisible({ timeout: 10_000 });
   await expect(page.getByText("Reps remaining estimated")).toBeVisible();
-  await expect(page.getByText("Estimated near your lifting limit")).toHaveCount(0);
+  await expect(page.getByText("Estimated 2 or fewer reps remaining")).toHaveCount(0);
   await expect(page.locator("div.grid.grid-cols-2.divide-x").getByText("3", { exact: true })).toBeVisible();
   expect(numericResult.reps[3].rir).toBe(2.6);
 });

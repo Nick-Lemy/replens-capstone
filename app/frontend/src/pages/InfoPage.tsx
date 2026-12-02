@@ -30,8 +30,8 @@ export function InfoPage({
           A clearer view of your set.
         </h1>
         <p className="mt-2 max-w-xl text-sm leading-6 text-muted">
-          RepLens estimates muscle fatigue during simultaneous dumbbell curls
-          using the number of reps likely remaining after each clear rep.
+          RepLens estimates repetitions in reserve (RIR) during simultaneous
+          dumbbell curls: how many complete reps may remain after each clear rep.
         </p>
       </div>
 
@@ -83,6 +83,11 @@ export function InfoPage({
         <p className="text-sm leading-6 text-muted">
           This is an indirect estimate based on movement, not a physiological
           measurement or a guarantee that another rep is safe.
+        </p>
+        <p className="text-sm leading-6 text-muted">
+          Weight lifted, training experience, rest, and intended pace are not
+          model inputs. Slower movement can have several causes, including an
+          intentional change in pace.
         </p>
       </section>
 

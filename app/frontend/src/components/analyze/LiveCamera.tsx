@@ -38,6 +38,11 @@ export function LiveCamera({
         )}
       </div>
 
+      <p className="px-1 text-xs leading-5 text-muted">
+        Live count and pace are provisional. RIR estimates require uploaded-video
+        analysis.
+      </p>
+
       <div className="flex min-h-60 items-center justify-center overflow-hidden rounded-xl bg-stage">
         <video
           ref={camera.video}
@@ -66,7 +71,8 @@ export function LiveCamera({
       )}
       {active && camera.repState.tracking && camera.repState.movement === "slowing" && (
         <p className="px-1 text-sm font-medium text-accent" role="status">
-          Possible fatigue: your recent reps are slower.
+          Recent reps are slower than your early reps. Pace alone does not
+          establish fatigue.
         </p>
       )}
       {active && camera.repState.tracking && camera.repState.movement === "building" && (

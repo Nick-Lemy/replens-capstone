@@ -11,8 +11,13 @@ export function ModelMetadata({ result }: { result: AnalysisResult }) {
           How this estimate works
         </summary>
         <p className="mt-3">
-          RepLens estimates muscle fatigue from visible movement and the number
-          of complete reps likely remaining. It cannot confirm muscle failure.
+          RepLens estimates repetitions in reserve (RIR), the number of complete
+          reps that may remain, from video-derived wrist movement. It does not
+          measure physiological fatigue or confirm muscle failure.
+        </p>
+        <p className="mt-2">
+          The model does not take weight lifted, training experience, rest, or
+          intended pace as inputs. Its estimates can be wrong.
         </p>
         {result.model && (
           <p className="mt-2">

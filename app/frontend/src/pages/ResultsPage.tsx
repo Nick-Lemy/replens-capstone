@@ -4,7 +4,7 @@ import { ResultVideo } from "../components/results/ResultVideo";
 import { PredictionChart } from "../components/results/PredictionChart";
 import { RepSelector } from "../components/results/RepSelector";
 import { ModelMetadata } from "../components/results/ModelMetadata";
-import { FatigueEstimate } from "../components/results/FatigueEstimate";
+import { RirEstimate } from "../components/results/RirEstimate";
 import type { AnalysisResult, SetReview } from "../lib/types";
 import { SetReviewCard } from "../components/results/review/SetReviewCard";
 import { Button, Notice, seconds } from "../components/shared/UI";
@@ -71,7 +71,7 @@ export function ResultsPage({
         setSelected={setSelected}
         player={player}
       />
-      <FatigueEstimate rep={rep} />
+      <RirEstimate rep={rep} />
       <p className="text-xs leading-5 text-muted">
         Estimates can start after rep 4 when movement is clear enough to
         measure. The first three reps build history.
