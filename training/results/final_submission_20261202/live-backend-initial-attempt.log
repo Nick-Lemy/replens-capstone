@@ -1,0 +1,65 @@
+$ playwright test tests/browser/live-backend.spec.ts --project=chromium-desktop
+[WebServer] INFO:     Started server process [6506]
+[WebServer] INFO:     Waiting for application startup.
+[WebServer] INFO:     Application startup complete.
+[WebServer] INFO:     Uvicorn running on http://127.0.0.1:8011 (Press CTRL+C to quit)
+[WebServer] (node:6530) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:6531) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 2 tests using 1 worker
+
+(node:6550) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] Analysis failed for 6e14ad6bef304d48a5126dc0e6fd9cfe
+[WebServer] Traceback (most recent call last):
+[WebServer]   File "/Users/zkaynl7/Projects/alu/velocity-tremor-ml/app/backend/services/jobs.py", line 101, in execute
+[WebServer]     discard_audio(path)
+[WebServer]   File "/Users/zkaynl7/Projects/alu/velocity-tremor-ml/app/backend/services/video.py", line 11, in discard_audio
+[WebServer]     probe = subprocess.run(
+[WebServer]             ^^^^^^^^^^^^^^^
+[WebServer]   File "/opt/homebrew/Cellar/python@3.12/3.12.14/Frameworks/Python.framework/Versions/3.12/lib/python3.12/subprocess.py", line 571, in run
+[WebServer]     raise CalledProcessError(retcode, process.args,
+[WebServer] subprocess.CalledProcessError: Command '['/opt/homebrew/bin/ffprobe', '-v', 'error', '-select_streams', 'a', '-show_entries', 'stream=index', '-of', 'json', '/var/folders/vy/n2g2qmsd4ydb998jmgpfkrvc0000gn/T/replens-4kvwao6j/6e14ad6bef304d48a5126dc0e6fd9cfe.mp4']' returned non-zero exit status 1.
+  ✘  1 [chromium-desktop] › tests/browser/live-backend.spec.ts:5:1 › live API journey reads current routes and handles an undecodable uploaded clip (500ms)
+(node:6561) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] I0000 00:00:1796199245.810921   77573 init-domain.cc:132] Fiber init: default domain = pthread, concurrency = 11, prefix = pthread-default
+[WebServer] INFO: [WebServer] Created TensorFlow Lite XNNPACK delegate for CPU.
+[WebServer] W0000 00:00:1796199245.871412   77576 inference_feedback_manager.cc:121] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+[WebServer] W0000 00:00:1796199245.941828   77580 inference_feedback_manager.cc:121] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+[WebServer] W0000 00:00:1796199245.988311   77581 landmark_projection_calculator.cc:81] Using NORM_RECT without IMAGE_DIMENSIONS is only supported for the square ROI. Provide IMAGE_DIMENSIONS or use PROJECTION_MATRIX.
+  ✓  2 [chromium-desktop] › tests/browser/live-backend.spec.ts:24:3 › opt-in local research clip › uploads a local clip through the real API and reaches results (20.6s)
+
+
+  1) [chromium-desktop] › tests/browser/live-backend.spec.ts:5:1 › live API journey reads current routes and handles an undecodable uploaded clip
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByText(/Analysis could not finish|could not finish|video|decode/i)
+    Expected: visible
+    Error: strict mode violation: getByText(/Analysis could not finish|could not finish|video|decode/i) resolved to 2 elements:
+        1) <div class="flex-1">Your browser cannot preview this format. The anal…</div> aka getByText('Your browser cannot preview')
+        2) <p class="text-sm font-medium">Sending your video</p> aka getByText('Sending your video')
+
+    Call log:
+      - Expect "toBeVisible" getByText(/Analysis could not finish|could not finish|video|decode/i) with timeout 30000ms
+      - waiting for getByText(/Analysis could not finish|could not finish|video|decode/i)
+
+
+      15 |   await expect(page.getByRole("button", { name: "Analyze set" })).toBeEnabled({ timeout: 10_000 });
+      16 |   await page.getByRole("button", { name: "Analyze set" }).click();
+    > 17 |   await expect(page.getByText(/Analysis could not finish|could not finish|video|decode/i)).toBeVisible({ timeout: 30_000 });
+         |                                                                                            ^
+      18 |   await expect(page.getByRole("button", { name: "Analyze set" })).toBeVisible();
+      19 | });
+      20 |
+        at /Users/zkaynl7/Projects/alu/velocity-tremor-ml/app/frontend/tests/browser/live-backend.spec.ts:17:92
+
+    Error Context: test-results/live-backend-live-API-jour-a75ef-n-undecodable-uploaded-clip-chromium-desktop/error-context.md
+
+  1 failed
+    [chromium-desktop] › tests/browser/live-backend.spec.ts:5:1 › live API journey reads current routes and handles an undecodable uploaded clip
+  1 passed (23.9s)
+[ELIFECYCLE] Command failed with exit code 1.

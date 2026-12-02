@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-02",
+  "timezone": "Africa/Kigali",
+  "base_commit": "f1d54431cf7f",
+  "working_tree": "combined revision captured before splitting changes into focused pull requests",
+  "machine": "arm64",
+  "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+  "python": "Python 3.12.14",
+  "node": "v26.8.1",
+  "pnpm": "11.25.0",
+  "deleted_source_files": [
+    "app/frontend/src/components/results/FatigueEstimate.tsx"
+  ],
+  "test_database": "disposable PostgreSQL 16, loopback port 55432; not production",
+  "changes_to_model_bundles": false,
+  "source_files": [
+    ".github/workflows/check.yml",
+    ".gitignore",
+    "README.md",
+    "app/backend/tests/test_analysis.py",
+    "app/backend/tests/test_pose_landmarks.py",
+    "app/frontend/src/components/analyze/LiveCamera.tsx",
+    "app/frontend/src/components/analyze/ModelSelector.tsx",
+    "app/frontend/src/components/results/ModelMetadata.tsx",
+    "app/frontend/src/components/results/RirEstimate.tsx",
+    "app/frontend/src/features/auth/AuthLayout.tsx",
+    "app/frontend/src/pages/AnalyzePage.tsx",
+    "app/frontend/src/pages/InfoPage.tsx",
+    "app/frontend/src/pages/ResultsPage.tsx",
+    "app/frontend/tests/browser/live-backend.spec.ts",
+    "app/frontend/tests/browser/live-counter.spec.ts",
+    "app/frontend/tests/browser/workflows.spec.ts",
+    "docs/testing/final-submission-results.md"
+  ]
+}

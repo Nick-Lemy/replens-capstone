@@ -1,0 +1,33 @@
+$ playwright test tests/browser/live-backend.spec.ts --project=chromium-desktop
+[WebServer] INFO:     Started server process [6761]
+[WebServer] INFO:     Waiting for application startup.
+[WebServer] INFO:     Application startup complete.
+[WebServer] INFO:     Uvicorn running on http://127.0.0.1:8011 (Press CTRL+C to quit)
+[WebServer] (node:6785) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:6786) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 2 tests using 1 worker
+
+(node:6803) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] Analysis failed for 2454d52da65b4ee9a75638ce659da43d
+[WebServer] Traceback (most recent call last):
+[WebServer]   File "/Users/zkaynl7/Projects/alu/velocity-tremor-ml/app/backend/services/jobs.py", line 101, in execute
+[WebServer]     discard_audio(path)
+[WebServer]   File "/Users/zkaynl7/Projects/alu/velocity-tremor-ml/app/backend/services/video.py", line 11, in discard_audio
+[WebServer]     probe = subprocess.run(
+[WebServer]             ^^^^^^^^^^^^^^^
+[WebServer]   File "/opt/homebrew/Cellar/python@3.12/3.12.14/Frameworks/Python.framework/Versions/3.12/lib/python3.12/subprocess.py", line 571, in run
+[WebServer]     raise CalledProcessError(retcode, process.args,
+[WebServer] subprocess.CalledProcessError: Command '['/opt/homebrew/bin/ffprobe', '-v', 'error', '-select_streams', 'a', '-show_entries', 'stream=index', '-of', 'json', '/var/folders/vy/n2g2qmsd4ydb998jmgpfkrvc0000gn/T/replens-m1ak3dx9/2454d52da65b4ee9a75638ce659da43d.mp4']' returned non-zero exit status 1.
+  ✓  1 [chromium-desktop] › tests/browser/live-backend.spec.ts:5:1 › live API journey reads current routes and handles an undecodable uploaded clip (464ms)
+[WebServer] I0000 00:00:1796199309.911014   79003 init-domain.cc:132] Fiber init: default domain = pthread, concurrency = 11, prefix = pthread-default
+[WebServer] INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+[WebServer] W0000 00:00:1796199309.948932   79006 inference_feedback_manager.cc:121] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+[WebServer] W0000 00:00:1796199309.963250   79006 inference_feedback_manager.cc:121] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+[WebServer] W0000 00:00:1796199310.004121   79005 landmark_projection_calculator.cc:81] Using NORM_RECT without IMAGE_DIMENSIONS is only supported for the square ROI. Provide IMAGE_DIMENSIONS or use PROJECTION_MATRIX.
+  ✓  2 [chromium-desktop] › tests/browser/live-backend.spec.ts:26:3 › opt-in local research clip › uploads a local clip through the real API and reaches results (19.6s)
+
+  2 passed (22.6s)

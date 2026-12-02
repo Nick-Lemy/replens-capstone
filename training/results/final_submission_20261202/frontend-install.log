@@ -1,0 +1,11 @@
+✓ Lockfile passes supply-chain policies (verified 16d ago)
+Lockfile is up to date, resolution step is skipped
+Progress: resolved 1, reused 0, downloaded 0, added 0
+Packages: +3
++++
+Progress: resolved 3, reused 3, downloaded 0, added 3, done
+
+devDependencies:
++ @playwright/test 1.65.1
+
+Done in 356ms using pnpm v11.25.0
