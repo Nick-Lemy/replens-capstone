@@ -1,0 +1,31 @@
+Name                                       Stmts   Miss Branch BrPart  Cover   Missing
+--------------------------------------------------------------------------------------
+app/backend/auth/__init__.py                   0      0      0      0   100%
+app/backend/auth/config.py                    16      0      0      0   100%
+app/backend/auth/database.py                  58     15     22      6    69%   28->54, 37-53, 73, 75, 83, 92
+app/backend/auth/limits.py                    18      2      6      2    83%   22, 24
+app/backend/auth/models.py                    23      0      0      0   100%
+app/backend/auth/routes.py                   142     17     18      1    88%   61, 94, 115-116, 147-148, 177-187
+app/backend/auth/service.py                   66     10     14      3    84%   55, 93, 98, 104-119
+app/backend/routes/__init__.py                 0      0      0      0   100%
+app/backend/routes/analyses.py                24      8      0      0    67%   12, 23-28, 39
+app/backend/routes/health.py                  10      5      0      0    50%   10-19
+app/backend/routes/live_estimates.py          50     20     10      0    50%   38-57, 62-82
+app/backend/routes/set_reviews.py              7      1      0      0    86%   11
+app/backend/services/__init__.py               0      0      0      0   100%
+app/backend/services/analysis.py              44      0     18      0   100%
+app/backend/services/jobs.py                 101      3     32      5    94%   39, 89->exit, 100, 104, 128->131
+app/backend/services/linear_predictor.py      66      9     28      5    83%   44, 76->84, 81, 86-87, 99-110, 119
+app/backend/services/motion_features.py      268    155    100     12    38%   14-18, 22-56, 76-89, 99->110, 103->110, 118-141, 148-149, 152, 155->145, 164-194, 198-205, 210-218, 221-271, 274, 289-341, 346, 349, 372, 413, 420, 438, 465
+app/backend/services/pose_landmarks.py        34      0     10      1    98%   45->53
+app/backend/services/pose_tracking.py         67     58     32      0     9%   14-114
+app/backend/services/predictor.py             69     36     26      6    43%   18, 23-38, 42-74, 94, 101, 108, 117
+app/backend/services/rep_signals.py          106     24     40     16    73%   13, 22, 55-63, 97, 101, 107-108, 121-122, 125-126, 131-132, 135-136, 139-140, 151-152, 156, 161, 165, 168
+app/backend/services/review.py                 4      0      0      0   100%
+app/backend/services/video.py                 18     10      4      1    41%   10, 29-63
+app/backend/sessions/__init__.py               0      0      0      0   100%
+app/backend/sessions/models.py                13      0      0      0   100%
+app/backend/sessions/routes.py                43      0      6      1    98%   55->58
+app/backend/sessions/schemas.py               29      3      8      3    84%   20, 25, 27
+--------------------------------------------------------------------------------------
+TOTAL                                       1276    376    374     62    66%

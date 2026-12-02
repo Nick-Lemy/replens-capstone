@@ -1,0 +1,52 @@
+/Users/zkaynl7/Projects/alu/velocity-tremor-ml/training/.venv/lib/python3.12/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+  from starlette.testclient import TestClient as TestClient  # noqa
+test_detected_curls_reach_both_bundled_models_after_fourth_rep (test_analysis.AnalysisPipelineTests.test_detected_curls_reach_both_bundled_models_after_fourth_rep) ... ok
+test_low_visibility_preserves_detected_reps_without_predicting_rir (test_analysis.AnalysisPipelineTests.test_low_visibility_preserves_detected_reps_without_predicting_rir) ... ok
+test_model_failure_keeps_detected_reps_and_reports_unavailability (test_analysis.AnalysisPipelineTests.test_model_failure_keeps_detected_reps_and_reports_unavailability) ... ok
+test_motion_gap_preserves_count_but_withholds_estimates_with_reasons (test_analysis.AnalysisPipelineTests.test_motion_gap_preserves_count_but_withholds_estimates_with_reasons) ... ok
+test_short_set_reports_history_requirement (test_analysis.AnalysisPipelineTests.test_short_set_reports_history_requirement) ... ok
+test_stationary_arms_return_no_reps_or_invented_predictions (test_analysis.AnalysisPipelineTests.test_stationary_arms_return_no_reps_or_invented_predictions) ... ok
+test_corrupt_video_fails_without_result (test_api.AnalysisApiTests.test_corrupt_video_fails_without_result) ... ok
+test_rejects_empty_upload (test_api.AnalysisApiTests.test_rejects_empty_upload) ... ok
+test_rejects_unsupported_extension (test_api.AnalysisApiTests.test_rejects_unsupported_extension) ... ok
+test_concurrent_first_requests_create_only_one_engine (test_api.DatabaseEngineConcurrencyTests.test_concurrent_first_requests_create_only_one_engine) ... ok
+test_email_tokens_reject_wrong_kind_expired_reused_and_bad_tokens (test_auth_sessions.AuthSessionRouteTests.test_email_tokens_reject_wrong_kind_expired_reused_and_bad_tokens) ... skipped "set REPLENS_TEST_DATABASE_URL to a loopback PostgreSQL database whose name contains 'test'"
+test_forgot_password_is_generic_and_email_failure_rolls_back_registration (test_auth_sessions.AuthSessionRouteTests.test_forgot_password_is_generic_and_email_failure_rolls_back_registration) ... skipped "set REPLENS_TEST_DATABASE_URL to a loopback PostgreSQL database whose name contains 'test'"
+test_jwt_tamper_logout_password_change_reset_revoke_old_tokens (test_auth_sessions.AuthSessionRouteTests.test_jwt_tamper_logout_password_change_reset_revoke_old_tokens) ... skipped "set REPLENS_TEST_DATABASE_URL to a loopback PostgreSQL database whose name contains 'test'"
+test_origin_cookie_security_and_expired_jwt (test_auth_sessions.AuthSessionRouteTests.test_origin_cookie_security_and_expired_jwt) ... skipped "set REPLENS_TEST_DATABASE_URL to a loopback PostgreSQL database whose name contains 'test'"
+test_private_saved_session_json_roundtrip_and_cross_user_crud_protection (test_auth_sessions.AuthSessionRouteTests.test_private_saved_session_json_roundtrip_and_cross_user_crud_protection) ... skipped "set REPLENS_TEST_DATABASE_URL to a loopback PostgreSQL database whose name contains 'test'"
+test_registration_validation_normalization_duplicate_and_verification_login (test_auth_sessions.AuthSessionRouteTests.test_registration_validation_normalization_duplicate_and_verification_login) ... skipped "set REPLENS_TEST_DATABASE_URL to a loopback PostgreSQL database whose name contains 'test'"
+test_saved_session_rejects_arbitrary_or_invalid_content (test_auth_sessions.AuthSessionRouteTests.test_saved_session_rejects_arbitrary_or_invalid_content) ... skipped "set REPLENS_TEST_DATABASE_URL to a loopback PostgreSQL database whose name contains 'test'"
+test_counts_rir_field_and_distinguishes_history_from_unavailable (test_capacity_benchmarks.CapacityBenchmarkResultTests.test_counts_rir_field_and_distinguishes_history_from_unavailable) ... ok
+test_admission_is_capped_at_three_including_queued_jobs (test_jobs.AnalysisJobManagerTests.test_admission_is_capped_at_three_including_queued_jobs) ... ok
+test_cancelled_job_cannot_be_revived_by_late_progress_or_result (test_jobs.AnalysisJobManagerTests.test_cancelled_job_cannot_be_revived_by_late_progress_or_result) ... ok
+test_invalid_uploads_are_rejected_and_closed (test_jobs.AnalysisJobManagerTests.test_invalid_uploads_are_rejected_and_closed) ... ok
+test_jobs_are_processed_serially (test_jobs.AnalysisJobManagerTests.test_jobs_are_processed_serially) ... ok
+test_missing_job_and_repeated_shutdown_are_stable (test_jobs.AnalysisJobManagerTests.test_missing_job_and_repeated_shutdown_are_stable) ... ok
+test_queued_cancel_never_starts_analysis (test_jobs.AnalysisJobManagerTests.test_queued_cancel_never_starts_analysis) ... ok
+test_shutdown_cancels_active_job_and_waits_for_cleanup (test_jobs.AnalysisJobManagerTests.test_shutdown_cancels_active_job_and_waits_for_cleanup) ... ok
+test_worker_failure_releases_slot_and_removes_file (test_jobs.AnalysisJobManagerTests.test_worker_failure_releases_slot_and_removes_file) ... ok
+test_confirmed_failure_and_visible_remaining_reps_are_required (test_motion_quality.MotionQualityGateTests.test_confirmed_failure_and_visible_remaining_reps_are_required) ... ok
+test_signal_features_reject_frame_time_gap_without_upsampling (test_motion_quality.MotionQualityGateTests.test_signal_features_reject_frame_time_gap_without_upsampling) ... ok
+test_signal_features_reject_three_frame_tracking_gap (test_motion_quality.MotionQualityGateTests.test_signal_features_reject_three_frame_tracking_gap) ... ok
+test_signal_features_require_at_least_25_hz (test_motion_quality.MotionQualityGateTests.test_signal_features_require_at_least_25_hz) ... ok
+test_coincident_joints_do_not_produce_a_finite_elbow_angle (test_pose_landmarks.PoseLandmarkTests.test_coincident_joints_do_not_produce_a_finite_elbow_angle) ... ok
+test_geometry_is_relative_to_shoulder_and_translation_invariant (test_pose_landmarks.PoseLandmarkTests.test_geometry_is_relative_to_shoulder_and_translation_invariant) ... ok
+test_missing_pose_returns_missing_values (test_pose_landmarks.PoseLandmarkTests.test_missing_pose_returns_missing_values) ... ok
+test_occluded_wrist_withholds_only_that_arm (test_pose_landmarks.PoseLandmarkTests.test_occluded_wrist_withholds_only_that_arm) ... ok
+test_bundled_models_preserve_family_feature_order_and_scaling (test_predictor.FrozenModelContractTests.test_bundled_models_preserve_family_feature_order_and_scaling) ... ok
+test_inference_scales_in_declared_order (test_predictor.FrozenModelContractTests.test_inference_scales_in_declared_order) ... ok
+test_rejects_corrupt_metadata_shapes_nonfinite_and_nonpositive_scale (test_predictor.FrozenModelContractTests.test_rejects_corrupt_metadata_shapes_nonfinite_and_nonpositive_scale) ... ok
+test_signal_predictions_are_unavailable_before_fourth_rep (test_predictor.FrozenModelContractTests.test_signal_predictions_are_unavailable_before_fourth_rep) ... ok
+test_camera_translation_is_removed_from_wrist_motion (test_signals.SignalTests.test_camera_translation_is_removed_from_wrist_motion) ... ok
+test_confirmed_failure_labels_count_back (test_signals.SignalTests.test_confirmed_failure_labels_count_back) ... ok
+test_detects_complete_synthetic_curls (test_signals.SignalTests.test_detects_complete_synthetic_curls) ... ok
+test_future_motion_does_not_change_current_window (test_signals.SignalTests.test_future_motion_does_not_change_current_window) ... ok
+test_motion_pose_restores_absolute_coordinates (test_signals.SignalTests.test_motion_pose_restores_absolute_coordinates) ... ok
+test_rejects_stationary_synthetic_arms (test_signals.SignalTests.test_rejects_stationary_synthetic_arms) ... ok
+test_synthetic_transverse_shaking_and_tracking_quality (test_signals.SignalTests.test_synthetic_transverse_shaking_and_tracking_quality) ... ok
+
+----------------------------------------------------------------------
+Ran 45 tests in 0.683s
+
+OK (skipped=7)
