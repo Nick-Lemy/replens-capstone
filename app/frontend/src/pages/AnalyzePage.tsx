@@ -44,7 +44,7 @@ export function AnalyzePage({
   return (
     <div className="animate-enter space-y-6">
       <h1 className="text-[30px] font-semibold leading-tight tracking-[-.035em] sm:text-[42px]">
-        Track muscle fatigue<span className="text-accent">.</span>
+        Estimate reps remaining<span className="text-accent">.</span>
       </h1>
       {!file && !busy && !liveOpen && (
         <section className="relative flex min-h-[210px] items-end overflow-hidden rounded-2xl border border-line bg-stage p-6 text-white sm:min-h-[270px] sm:p-8">

@@ -25,8 +25,8 @@ export function ModelSelector({
     >
       <legend className="px-1 text-sm font-medium">Prediction model</legend>
       <p className="text-xs leading-5 text-muted">
-        Shaking is a candidate tremor signal, not a validated physiological
-        measurement.
+        Shaking is a video-derived movement feature. It has not been validated
+        as physiological tremor.
       </p>
       {loading ? (
         <p role="status" className="text-sm text-muted">
